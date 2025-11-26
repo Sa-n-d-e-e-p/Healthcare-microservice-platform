@@ -1,0 +1,8 @@
+/Users/sandeepr/Desktop/healthcare-microservices-admin-w-frontend/profile-service/src/main/java/com/health/profile/ProfileServiceApplication.java
+/Users/sandeepr/Desktop/healthcare-microservices-admin-w-frontend/profile-service/src/main/java/com/health/profile/api/ProfileController.java
+/Users/sandeepr/Desktop/healthcare-microservices-admin-w-frontend/profile-service/src/main/java/com/health/profile/model/Doctor.java
+/Users/sandeepr/Desktop/healthcare-microservices-admin-w-frontend/profile-service/src/main/java/com/health/profile/model/Patient.java
+/Users/sandeepr/Desktop/healthcare-microservices-admin-w-frontend/profile-service/src/main/java/com/health/profile/repo/DoctorRepository.java
+/Users/sandeepr/Desktop/healthcare-microservices-admin-w-frontend/profile-service/src/main/java/com/health/profile/repo/PatientRepository.java
+/Users/sandeepr/Desktop/healthcare-microservices-admin-w-frontend/profile-service/src/main/java/com/health/profile/security/JwtAuthFilter.java
+/Users/sandeepr/Desktop/healthcare-microservices-admin-w-frontend/profile-service/src/main/java/com/health/profile/security/SecurityConfig.java
